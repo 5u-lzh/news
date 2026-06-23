@@ -1,0 +1,21 @@
+{
+    "scripts":  {
+                    "dev":  "concurrently \"npm:server\" \"npm:client\"",
+                    "build":  "vite build",
+                    "preview":  "vite preview --host 0.0.0.0",
+                    "client":  "vite --host 0.0.0.0",
+                    "server":  "node server/index.js"
+                },
+    "dependencies":  {
+                         "@vitejs/plugin-react":  "latest",
+                         "concurrently":  "^10.0.3",
+                         "dotenv":  "^17.4.2",
+                         "express":  "^5.2.1",
+                         "lucide-react":  "latest",
+                         "react":  "latest",
+                         "react-dom":  "latest",
+                         "rss-parser":  "^3.13.0",
+                         "vite":  "latest"
+                     },
+    "type":  "module"
+}
